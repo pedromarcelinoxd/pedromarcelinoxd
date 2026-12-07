@@ -21,9 +21,6 @@
       <h3><a href="https://github.com/pedromarcelinoxd/quiz-programadores">Quiz para Programadores</a></h3>
       <p>Quiz de lógica, linguagens e desenvolvimento web, com pontuação e resultado final. Meu primeiro projeto web.</p>
       <code>HTML</code> <code>CSS</code>
-      <h3><a href="https://github.com/pedromarcelinoxd/algoritmos-e-programacao">Algoritmos e Programação</a></h3>
-      <p>Exercícios da disciplina resolvidos em C, organizados por lista.</p>
-      <code>C</code>
     </td>
   </tr>
 </table>
