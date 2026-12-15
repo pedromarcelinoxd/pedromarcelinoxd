@@ -18,9 +18,6 @@
     <td colspan="2" valign="top">
       <h3><a href="https://github.com/pedromarcelinoxd/monevo">Monevo</a></h3>
       <p>Meu app de finanças e organização pessoal: contas, lançamentos, cartões, dívidas, metas, agenda e tarefas num lugar só. Roda no PC, no celular como app instalado e na web. Tem o <b>Niko</b>, um assistente que anota gastos e responde perguntas como "quanto posso gastar no sábado?".</p>
-      <a href="https://github.com/pedromarcelinoxd/monevo">
-        <img src="https://raw.githubusercontent.com/pedromarcelinoxd/monevo/main/docs/prints/visao-geral.png" alt="Visão geral do Monevo, com dados fictícios" width="100%">
-      </a>
       <p><a href="https://github.com/pedromarcelinoxd/monevo"><b>Ver o repositório →</b></a></p>
       <code>TypeScript</code> <code>Next.js</code> <code>React</code> <code>Tailwind</code> <code>SQLite</code> <code>Vercel</code> <code>PWA</code>
     </td>
